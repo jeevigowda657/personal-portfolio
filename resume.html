@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Jeevitha N Y</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Jeevitha N Y</a>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Top Header with Profile Photo -->
+    <div class="page-header" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1.25rem;">
+      <div style="display:flex; align-items:center; gap:1.25rem; flex-wrap:wrap;">
+        <img
+          src="images/profile.jpeg"
+          alt="Jeevitha N Y"
+          class="profile-photo"
+          style="width:110px; height:110px; margin:0; flex-shrink:0;"
+        />
+        <div>
+          <h1 style="letter-spacing: 0.5px;">JEEVITHA N Y</h1>
+          <p style="font-size: 1.05rem; color: var(--accent); font-weight: 500; margin-bottom: 0.35rem;">
+            Computer Science and Engineering Student
+          </p>
+          <p style="font-size: 0.95rem;">
+            Hassan, Karnataka &nbsp;|&nbsp;
+            <a href="tel:9663269840">9663269840</a> &nbsp;|&nbsp;
+            <a href="mailto:jeevijee657@gmail.com">jeevijee657@gmail.com</a>
+          </p>
+          <p style="font-size: 0.95rem; margin-top: 0.25rem;">
+            <a href="https://www.linkedin.com/in/jeevitha-n-y-2b4804341" target="_blank">LinkedIn</a> &nbsp;|&nbsp;
+            <a href="https://github.com/jeevigowda657" target="_blank">GitHub</a>
+          </p>
+        </div>
+      </div>
+      <button id="printResumeBtn" class="btn btn-primary no-print">Print / Save as PDF</button>
+    </div>
+
+    <!-- Profile -->
+    <div class="card" style="margin-bottom: 1.25rem;">
+      <h3>PROFILE</h3>
+      <p>
+        Motivated Computer Science and Engineering student with a CGPA of 9.1 and a strong
+        interest in software development, machine learning and AI automation. Eager to apply
+        programming knowledge and collaborative skills in an internship or entry-level opportunity.
+      </p>
+    </div>
+
+    <!-- Education -->
+    <div class="card" style="margin-bottom: 1.25rem;">
+      <h3 style="margin-bottom: 0.75rem;">EDUCATION</h3>
+      <div style="margin-bottom: 0.85rem;">
+        <p style="color: var(--text-main);"><strong>B.E. in Computer Science and Engineering</strong> &nbsp;|&nbsp; CGPA: 9.1</p>
+        <p>Rajeev Institute of Technology, Hassan &nbsp;|&nbsp; 2024–2028 (Expected)</p>
+      </div>
+      <div style="margin-bottom: 0.85rem;">
+        <p style="color: var(--text-main);"><strong>PUC</strong> &nbsp;|&nbsp; 94%</p>
+        <p>St. Philomena’s Girl’s PU College, Hassan</p>
+      </div>
+      <div>
+        <p style="color: var(--text-main);"><strong>SSLC</strong> &nbsp;|&nbsp; 97%</p>
+        <p>St. Philomena’s Girl’s High School, Hassan</p>
+      </div>
+    </div>
+
+    <!-- Technical Skills -->
+    <div class="card" style="margin-bottom: 1.25rem;">
+      <h3 style="margin-bottom: 0.75rem;">TECHNICAL SKILLS</h3>
+      <p><strong>Programming:</strong> Python, Java, JavaScript, C, C++</p>
+      <p><strong>Web technologies:</strong> HTML, CSS</p>
+      <p><strong>Concepts:</strong> Object-Oriented Programming (OOP), DBMS, SQL</p>
+      <p><strong>Interests:</strong> Machine Learning, AI agents, workflow automation</p>
+    </div>
+
+    <!-- Academic Project -->
+    <div class="card" style="margin-bottom: 1.25rem;">
+      <h3 style="margin-bottom: 0.5rem;">ACADEMIC PROJECT</h3>
+      <p style="color: var(--text-main);"><strong>Machine Learning-Based Prediction of Energy Consumption in Computing Systems</strong></p>
+      <p>
+        Studied machine learning approaches for predicting energy consumption in computing systems.
+        Explored existing limitations and suitable algorithms as part of a team project.
+      </p>
+    </div>
+
+    <!-- Certifications -->
+    <div class="card" style="margin-bottom: 1.25rem;">
+      <h3 style="margin-bottom: 0.5rem;">CERTIFICATIONS</h3>
+      <ul style="padding-left: 1.25rem; color: var(--text-muted);">
+        <li>HTML5 – The Language | Infosys Springboard</li>
+        <li>Computational Theory: Using Turing, Transducers, &amp; Complexity Classes | Infosys Springboard</li>
+        <li>Final Exam: ML Programmer | Infosys Springboard</li>
+        <li>Computational Theory: Language Principle &amp; Finite Automata Theory | Infosys Springboard</li>
+      </ul>
+    </div>
+
+    <!-- Events & Participation -->
+    <div class="card" style="margin-bottom: 1.25rem;">
+      <h3 style="margin-bottom: 0.5rem;">EVENTS &amp; PARTICIPATION</h3>
+      <ul style="padding-left: 1.25rem; color: var(--text-muted);">
+        <li>CODESTORM 2026 | GDG on Campus, RIT Hassan</li>
+        <li>AUTOMATHON 2.0 – Building AI Agents | Malnad College of Engineering (MCE), Hassan</li>
+        <li>Google Student Ambassador – AUTOMATHON 2.0 | MCE Hassan</li>
+      </ul>
+    </div>
+
+    <!-- Certificate Images Gallery -->
+    <div class="card" style="margin-bottom: 1.25rem;">
+      <h3 style="margin-bottom: 0.85rem;">CERTIFICATE GALLERY</h3>
+      <div class="grid-3">
+        <div class="card" style="padding: 1rem;">
+          <a href="images/cert-html5.jpeg" target="_blank">
+            <img src="images/cert-html5.jpeg" alt="HTML5 – The Language | Infosys Springboard" class="cert-img" />
+          </a>
+          <p style="color: var(--text-main); font-weight: 600;">HTML5 – The Language</p>
+          <p style="font-size: 0.85rem;">Infosys Springboard</p>
+        </div>
+
+        <div class="card" style="padding: 1rem;">
+          <a href="images/cert-turing.jpeg" target="_blank">
+            <img src="images/cert-turing.jpeg" alt="Computational Theory: Using Turing, Transducers, & Complexity Classes" class="cert-img" />
+          </a>
+          <p style="color: var(--text-main); font-weight: 600;">Computational Theory: Turing &amp; Complexity</p>
+          <p style="font-size: 0.85rem;">Infosys Springboard</p>
+        </div>
+
+        <div class="card" style="padding: 1rem;">
+          <a href="images/cert-ml.jpeg" target="_blank">
+            <img src="images/cert-ml.jpeg" alt="Final Exam: ML Programmer" class="cert-img" />
+          </a>
+          <p style="color: var(--text-main); font-weight: 600;">Final Exam: ML Programmer</p>
+          <p style="font-size: 0.85rem;">Infosys Springboard</p>
+        </div>
+
+        <div class="card" style="padding: 1rem;">
+          <a href="images/cert-automata.jpeg" target="_blank">
+            <img src="images/cert-automata.jpeg" alt="Computational Theory: Language Principle & Finite Automata Theory" class="cert-img" />
+          </a>
+          <p style="color: var(--text-main); font-weight: 600;">Language Principle &amp; Finite Automata</p>
+          <p style="font-size: 0.85rem;">Infosys Springboard</p>
+        </div>
+
+        <div class="card" style="padding: 1rem;">
+          <a href="images/cert-codestorm.jpeg" target="_blank">
+           <img src="images/cert-codestorm.jpeg" alt="CODESTORM 2026 | GDG on Campus, RIT Hassan" class="cert-img" />
+          </a>
+          <p style="color: var(--text-main); font-weight: 600;">CODESTORM 2026</p>
+          <p style="font-size: 0.85rem;">GDG on Campus, RIT Hassan</p>
+        </div>
+
+        <div class="card" style="padding: 1rem;">
+          <a href="images/cert-automathon.jpeg" target="_blank">
+            <img src="images/cert-automathon.jpeg" alt="AUTOMATHON 2.0 – Building AI Agents | MCE Hassan" class="cert-img" />
+          </a>
+          <p style="color: var(--text-main); font-weight: 600;">AUTOMATHON 2.0 – Building AI Agents</p>
+          <p style="font-size: 0.85rem;">MCE Hassan</p>
+        </div>
+
+        <div class="card" style="padding: 1rem;">
+          <a href="images/cert-google.jpeg" target="_blank">
+            <img src="images/cert-google.jpeg" alt="Google Student Ambassador – AUTOMATHON 2.0 | MCE Hassan" class="cert-img" />
+          </a>
+          <p style="color: var(--text-main); font-weight: 600;">Google Student Ambassador – AUTOMATHON 2.0</p>
+          <p style="font-size: 0.85rem;">MCE Hassan</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Soft Skills & Languages -->
+    <div class="card">
+      <h3 style="margin-bottom: 0.5rem;">SOFT SKILLS &amp; LANGUAGES</h3>
+      <p>Teamwork, problem-solving, communication, adaptability &nbsp;|&nbsp; English, Kannada, Hindi</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Jeevitha N Y • Resume Page</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

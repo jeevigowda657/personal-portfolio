@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Jeevitha N Y</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Jeevitha N Y</a>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Contact Me</h1>
+      <p>Fill out the form below to test JavaScript/jQuery validation and live submission output.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" class="form-control" placeholder="Enter your full name" />
+            <div class="error-msg" id="nameError"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" class="form-control" placeholder="jeevijee657@gmail.com" />
+            <div class="error-msg" id="emailError"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" class="form-control" placeholder="Inquiry / Feedback" />
+            <div class="error-msg" id="subjectError"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="4" class="form-control" placeholder="Write your message..."></textarea>
+            <div class="error-msg" id="messageError"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Submit Message</button>
+        </form>
+
+        <div id="formOutput" class="output-box">
+          <h3 style="color: var(--success); margin-bottom: 0.5rem;">Form Submitted Successfully!</h3>
+          <p><strong>Name:</strong> <span id="outName"></span></p>
+          <p><strong>Email:</strong> <span id="outEmail"></span></p>
+          <p><strong>Subject:</strong> <span id="outSubject"></span></p>
+          <p><strong>Message:</strong> <span id="outMessage"></span></p>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 0.5rem;">
+            Submitted at: <span id="outTime"></span>
+          </p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Direct Contact Info</h3>
+        <p style="margin-top: 0.8rem;"><strong>Name:</strong> Jeevitha N Y</p>
+        <p><strong>USN:</strong> 4RA24CS046</p>
+        <p><strong>College:</strong> Rajeev Institute of Technology, Hassan</p>
+        <p><strong>Location:</strong> Hassan, Karnataka, India</p>
+        <p><strong>Email:</strong> jeevijee657@gmail.</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">
+          <em>Tip for submission:</em> Take a screenshot of the filled form and the green
+          <strong>Form Submitted Successfully!</strong> box to fulfill your report's
+          "Demonstration of form submission and output" requirement.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Jeevitha N Y • Contact Page</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

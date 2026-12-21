@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects &amp; Certificates | Jeevitha N Y</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Jeevitha N Y </a>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Projects &amp; Certifications</h1>
+      <p>Filter projects dynamically using jQuery and browse all verified certificates.</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="ml">Machine Learning</button>
+      <button class="filter-btn" data-filter="automation">AI &amp; n8n</button>
+      <button class="filter-btn" data-filter="web">Web Dev</button>
+    </div>
+
+    <div class="grid-2" style="margin-bottom:3rem;">
+      <div class="card project-card" data-category="ml">
+        <h3>Plant Disease Detection</h3>
+        <p>Machine learning project focused on identifying and classifying plant leaf diseases from images to assist early agricultural diagnosis.</p>
+        <div class="skill-tags"><span class="tag">Python</span><span class="tag">Machine Learning</span></div>
+      </div>
+
+      <div class="card project-card" data-category="automation">
+        <h3>Solving Real-World Problems using n8n</h3>
+        <p>Designed automated AI workflows and agent integrations using n8n to streamline repetitive tasks and solve practical real-world problems.</p>
+        <div class="skill-tags"><span class="tag">n8n</span><span class="tag">AI Agents</span><span class="tag">Automation</span></div>
+      </div>
+
+      <div class="card project-card" data-category="web">
+        <h3>GDG on Campus RIT Club Website</h3>
+        <p>Created a dedicated website for the Google Developer Groups (GDG) on Campus club at Rajeev Institute of Technology, Hassan.</p>
+        <div class="skill-tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
+      </div>
+
+      <div class="card project-card" data-category="ml">
+        <h3>ML-Based Energy Prediction in Computing Systems</h3>
+        <p>Team academic project studying machine learning approaches, existing limitations, and suitable algorithms for predicting energy consumption in computing systems.</p>
+        <div class="skill-tags"><span class="tag">ML</span><span class="tag">Research</span><span class="tag">Energy Analytics</span></div>
+      </div>
+    </div>
+
+    <div class="page-header">
+      <h1>Certificates &amp; Participation</h1>
+      <p>Verified course completions and hackathon achievements (click any image to view full size).</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card">
+        <a href="images/cert-html5.jpeg" target="_blank"><img src="images/cert-html5.jpeg" alt="HTML5 Certificate" class="cert-img" /></a>
+        <h3>HTML5 – The Language</h3>
+        <p>Infosys Springboard • Nov 16, 2026</p>
+      </div>
+
+      <div class="card">
+        <a href="images/cert-ml.jpeg" target="_blank"><img src="images/cert-ml.jpeg" alt="ML Programmer Certificate" class="cert-img" /></a>
+        <h3>Final Exam: ML Programmer</h3>
+        <p>Infosys Springboard • Nov 16, 2026</p>
+      </div>
+
+      <div class="card">
+        <a href="images/cert-turing.jpeg" target="_blank"><img src="images/cert-turing.jpeg" alt="Computational Theory Certificate" class="cert-img" /></a>
+        <h3>Computational Theory: Turing &amp; Complexity</h3>
+        <p>Infosys Springboard • Nov 16, 2026</p>
+      </div>
+
+      <div class="card">
+        <a href="images/cert-automata.jpeg" target="_blank"><img src="images/cert-automata.jpeg" alt="Finite Automata Certificate" class="cert-img" /></a>
+        <h3>Language Principle &amp; Finite Automata</h3>
+        <p>Infosys Springboard • Nov 17, 2026</p>
+      </div>
+
+      <div class="card">
+        <a href="images/cert-codestorm.jpeg" target="_blank"><img src="images/cert-codestorm.jpeg" alt="CODESTORM 2026 Certificate" class="cert-img" /></a>
+        <h3>CODESTORM 2026</h3>
+        <p>GDG on Campus, RIT Hassan • Nov 18, 2026</p>
+      </div>
+
+      <div class="card">
+        <a href="images/cert-automathon.jpeg" target="_blank"><img src="images/cert-automathon.jpeg" alt="AUTOMATHON 2.0 MCE Certificate" class="cert-img" /></a>
+        <h3>AUTOMATHON 2.0 – Building AI Agents</h3>
+        <p>MCE Hassan • Nov 11–12, 2026</p>
+      </div>
+
+      <div class="card">
+        <a href="images/cert-google.jpeg" target="_blank"><img src="images/cert-google.jpeg" alt="Google Student Ambassador Certificate" class="cert-img" /></a>
+        <h3>Google Student Ambassador – AUTOMATHON 2.0</h3>
+        <p>MCE Hassan • Nov 11–12, 2026</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Jeevitha N Y • Projects &amp; Certificates Page</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

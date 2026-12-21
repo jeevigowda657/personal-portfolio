@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio-data | Jeevitha N Y</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Jeevitha N Y</a>
+      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="resume.html">Resume</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Bio-data</h1>
+      <p>Personal details, background, and academic profile.</p>
+    </div>
+
+    <div class="table-wrapper" style="margin-bottom:1.5rem;">
+      <table>
+        <tbody>
+          <tr><th>Full Name</th><td>Jeevitha N Y</td></tr>
+          <tr><th>USN</th><td>4RA24CS046</td></tr>
+          <tr><th>Course / Branch</th><td>B.E. – Computer Science and Engineering</td></tr>
+          <tr><th>College</th><td>Rajeev Institute of Technology, Hassan</td></tr>
+          <tr><th>Gender</th><td>Female</td></tr>
+          <tr><th>Nationality</th><td>Indian</td></tr>
+          <tr><th>Languages Known</th><td>English, Kannada</td></tr>
+          <tr><th>Address</th><td>Hassan, Karnataka, India</td></tr>
+          <tr><th>Email</th><td>jeevijee657@gmail.com</td></tr>
+          <tr><th>Hobbies</th><td>Digital Design, Exploring Tech, Music, Sleeping</td></tr>
+          <tr><th>Strengths</th><td>Detail-oriented, Quick Learner, Structured Documentation</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem;">
+        <h3>Declaration</h3>
+        <button id="toggleDeclBtn" class="btn btn-outline">Show / Hide Declaration</button>
+      </div>
+      <p id="declarationText" style="margin-top:0.8rem;">
+        I hereby declare that all the information furnished above is true and correct
+        to the best of my knowledge and belief.
+        <br /><br />
+        <strong>Place:</strong> Hassan, Karnataka &nbsp;|&nbsp; <strong>Signature:</strong> Jeevitha N Y
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Jeevitha N Y • Bio-data Page</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
